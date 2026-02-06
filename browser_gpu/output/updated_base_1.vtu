@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<VTKFile type="UnstructuredGrid" version="0.1" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <UnstructuredGrid>
+    <Piece NumberOfPoints="61"                   NumberOfCells="118"                 >
+      <PointData Scalars="SurfaceTemperature">
+        <DataArray type="Float32" Name="SurfaceTemperature" format="appended" RangeMin="20"                   RangeMax="80"                   offset="0"                   />
+      </PointData>
+      <CellData>
+      </CellData>
+      <Points>
+        <DataArray type="Float32" Name="Points" NumberOfComponents="3" format="appended" RangeMin="1.25"                 RangeMax="1.600781075"          offset="280"                 >
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              1.25
+            </Value>
+            <Value index="1">
+              1.600781075
+            </Value>
+          </InformationKey>
+        </DataArray>
+      </Points>
+      <Cells>
+        <DataArray type="Int64" Name="connectivity" format="appended" RangeMin=""                     RangeMax=""                     offset="696"                 />
+        <DataArray type="Int64" Name="offsets" format="appended" RangeMin=""                     RangeMax=""                     offset="1172"                />
+        <DataArray type="UInt8" Name="types" format="appended" RangeMin=""                     RangeMax=""                     offset="1508"                />
+      </Cells>
+    </Piece>
+  </UnstructuredGrid>
+  <AppendedData encoding="base64">
+   _AQAAAACAAAD0AAAAvwAAAA==eJxjYPBwYgBi2e4QJ57PCU6MorlOn89VAMWanJJc2p1uqvY4bZk2wamha4qT2rfpTvwXZjlZCcx1itwwz+n26vlAdQvANIgPEgfJg9SB1IP0gfSDzAGZBzIXZD7IHpB9IHsfl1g7feHRd/r/SsmJ11AcKMbjZFvO6DQ3472j/tK7jv+vnnVMUz/geHT/Fkex/asd59gtdZwcsNARaC+YBvFB4iB5kDqQepA+kH6QOSDzQOaCzAfZA7IPAHEQYXA=AQAAAACAAADcAgAAJAEAAA==eJxNkiFOBUEQRMcgUSSEhOD4CgUGxfQFSBBg0QRJMPAF4QJ4FFnDCdA7pT8JCQocAsEtSOia3SK1Zmpne6rf1HYpQ5T/Z0Ap9yH9+3gXaxsfR9TfF8t4+zmr1Fc317E8fOp65+syVvHe9efLOc8G9bh9Elu3m5OuNRbHe11z5Ts1v7Nu6ltiOj+AfvSlZh/2o2Z/clCTi3zUB/sPuxN33x+1n/VN9enT5JP+Tf7ZF+qbPBBPckKcuUL8+R26V56D7pt+UA7ZB8on+0O5JReUZ/Im9/rC9kerb+bTzL9ZXxgPjBPGD7sX7L6wHGD5wHKD5dn16+r0mdyWv+qr6uf/Jf8q//n/iifEM8+D+EP88/zA5go2b8onlM88n83mdvwDpo8kqw==AQAAAACAAAAQCwAAUwEAAA==eJxd1DV2A0EUBVFZMBoxMzMzw/7X5cCupDp5p27n/x35e6///Wjxrxb/0eJRLR7T4nEtntDigfopD+RJLR6qH3L6Lg/lKS2e1uIZLZ7V4jktntfiBS1e1OIlLV7W4hUtXtXiNS1e1+INLd7U4i0t3tbiHS3e1eI9Ld7X4gMtPtTiIy0+1uITLT7V4jMtPtfiCy2+1OIrLb7W4hstvtXiOy2+1+IHLX7U4if1TU5f5fRFflbzz+NeRuV0TE7H5XRCTgdyOimnQzmdktNpOZ2R01k5nZPTeTldkNNFOV2S02U5XZHTVTldk9N1Od2Q00053ZLTbTndkdNdOd2T0305PZDTQzk9ktNjOT2R01M5PZPTczm9kNNLOb2S02s5vZHTWzm9k9N7OX2Q00c5fZL7TkXUvlf0VU7f5PRdTj/k9FNOv+T0W05/5PRXTnOPfwFYsSd7AQAAAACAAACwAwAA6QAAAA==eJwtxVtEAwAAAMAeSimllFJKKaWUspRSSimllFJKaUoRMcaIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiKiP3f1cfExUopOd6nRnOtu5znehi13qcle62rWuc4Ob3OI2d7jLPe7zgIc84jFPOOhpz3rO8w457IgXvOglL3vFq17zuje86S1ve8e73vO+D3zoIx/7xKc+87kvfOkrX/vGt77zvR/86Cc/+8WvfvO7P/zpL3/7x7/+c1xs9AQnOcVpznCWc5znAhe5xGWucJVrHHC9G93sVre7093udb8HPexRj3vSU57xP2rSMWk=AQAAAACAAAB2AAAADAAAAA==eJxjZR0IAACJlwJP
+  </AppendedData>
+</VTKFile>

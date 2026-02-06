@@ -1,0 +1,14 @@
+# For local development (client rendering in browser), prefer the stable VTK wheel
+vtk==9.3.0
+
+# Trame stack
+trame==3.6.3
+trame-vtk==2.8.9
+trame-vuetify==2.6.2
+trame-vtklocal
+wslink==2.1.0
+aiohttp==3.9.5
+
+# Note: If you specifically need EGL headless rendering in a container, you can use:
+# --extra-index-url https://wheels.vtk.org
+# vtk-egl==9.3.20240907.dev0

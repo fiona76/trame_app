@@ -1,0 +1,29 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="16">
+            <item index="0" class="java.lang.String" itemvalue="beautifulsoup4" />
+            <item index="1" class="java.lang.String" itemvalue="protobuf" />
+            <item index="2" class="java.lang.String" itemvalue="shapely" />
+            <item index="3" class="java.lang.String" itemvalue="pyexcel-ods" />
+            <item index="4" class="java.lang.String" itemvalue="pyexcel-io" />
+            <item index="5" class="java.lang.String" itemvalue="google-cloud" />
+            <item index="6" class="java.lang.String" itemvalue="google" />
+            <item index="7" class="java.lang.String" itemvalue="lml" />
+            <item index="8" class="java.lang.String" itemvalue="pyexcel-ezodf" />
+            <item index="9" class="java.lang.String" itemvalue="pyexcel-ods3" />
+            <item index="10" class="java.lang.String" itemvalue="proto-plus" />
+            <item index="11" class="java.lang.String" itemvalue="PyQt5_sip" />
+            <item index="12" class="java.lang.String" itemvalue="lxml" />
+            <item index="13" class="java.lang.String" itemvalue="soupsieve" />
+            <item index="14" class="java.lang.String" itemvalue="pytz" />
+            <item index="15" class="java.lang.String" itemvalue="ImageHash" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
